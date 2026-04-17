@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u5F20\u4E09",
+    "Email": "zhangsan@example.com",
+    "Age": 25,
+    "CreatedAt": "2026-04-17T16:39:29.7214504+08:00"
+  },
+  {
+    "Id": 2,
+    "Name": "\u674E\u56DB",
+    "Email": "lisi@example.com",
+    "Age": 30,
+    "CreatedAt": "2026-04-17T16:39:29.7292516+08:00"
+  },
+  {
+    "Id": 3,
+    "Name": "\u738B\u4E94",
+    "Email": "wangwu@example.com",
+    "Age": 28,
+    "CreatedAt": "2026-04-17T16:39:29.7310051+08:00"
+  }
+]
